@@ -6,4 +6,4 @@ The provided test cases will be turned into an user's handbook in the future, bu
 
 # Defined Use Cases By Priority
 
-## [Providing `Motivational`s on a daily base](MotivationalOfTheDayUseCase) 🥇
+## [Providing `Motivational`s on a daily base](Motivational Of The Day: Use Case) 🥇
