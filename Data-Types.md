@@ -1,4 +1,4 @@
-# Data Types🥇
+Priority🥇
 
 ## Required Data Type: `Motivational`
 
