@@ -6,7 +6,7 @@
 1. Requires data representing a `Motivational`
 2. Requires data representing a `Day`
 
-> See [Data Types](Datatypes.md) for detailled data type information
+> See [Data Types](Datatypes) for detailled data type information
 
 ### Successful Scenarios
 
